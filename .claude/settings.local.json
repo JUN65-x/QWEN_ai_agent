@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python \"D:\\\\电子书\\\\ai agent\\\\langchain应用\\\\ChatPromptTemplate.py\")"
+    ]
+  }
+}
