@@ -1,7 +1,9 @@
 {
   "permissions": {
     "allow": [
-      "Bash(python \"D:\\\\电子书\\\\ai agent\\\\langchain应用\\\\ChatPromptTemplate.py\")"
+      "Bash(python \"D:\\\\电子书\\\\ai agent\\\\langchain应用\\\\ChatPromptTemplate.py\")",
+      "Bash(python \"Runnable接口源码查看.py\")",
+      "Bash(python \"访问QWEN大模型.py\")"
     ]
   }
 }

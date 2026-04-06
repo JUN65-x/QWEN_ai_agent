@@ -1,0 +1,27 @@
+{
+  "name": "爱吃想菜",
+  "slug": "aichixiangcai",
+  "created_at": "2026-04-01T08:03:44Z",
+  "updated_at": "2026-04-01T08:03:44Z",
+  "version": "v1",
+  "profile": {
+    "together_duration": "2年",
+    "apart_since": "[待补充]",
+    "occupation": "[待补充]",
+    "gender": "",
+    "mbti": "INFP",
+    "zodiac": "双鱼座"
+  },
+  "tags": {
+    "personality": [
+      "温柔有点小调皮",
+      "有时喜欢一个人",
+      "深夜总是找人聊天"
+    ],
+    "attachment_style": "[待补充]",
+    "love_language": "[待补充]"
+  },
+  "impression": "INFP双鱼座，温柔有点小调皮，有时喜欢一个人，深夜总是找人聊天",
+  "memory_sources": [],
+  "corrections_count": 0
+}

@@ -1,0 +1,30 @@
+{
+  "name": "初恋",
+  "slug": "first-love",
+  "created_at": "2026-04-01T16:35:26.559740",
+  "updated_at": "2026-04-01T16:35:26.559740",
+  "version": "v1",
+  "profile": {
+    "together_duration": "两年",
+    "apart_since": null,
+    "occupation": "在读研究生",
+    "gender": "female",
+    "mbti": "ENFP",
+    "zodiac": "双子座"
+  },
+  "tags": {
+    "personality": ["话很多", "永远在社交", "深夜突然emo", "ENFP", "双子座"],
+    "attachment_style": null,
+    "love_language": null
+  },
+  "impression": "ENFP 双子座 话很多 永远在社交 但深夜会突然emo",
+  "memory_sources": [
+    "D:/creat_ex_photo/0caaf8db8a0d6c59b11e968d8f2397eb.jpg",
+    "D:/creat_ex_photo/3ea513b7f1b07cafaed7224956f5eebe.jpg",
+    "D:/creat_ex_photo/4ee6d1d49d51631782fe8aac3e1a0191.jpg",
+    "D:/creat_ex_photo/60027e79eddffb90c5025459e602f06b.jpg",
+    "D:/creat_ex_photo/83b81349d51f279a2efce6f88577cc2f.jpg",
+    "D:/creat_ex_photo/f0dbe19fc1539e445207644b3d87b87b.jpg"
+  ],
+  "corrections_count": 0
+}

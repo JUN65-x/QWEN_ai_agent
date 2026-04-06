@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p exes/aichixiangcai/versions)",
+      "Bash(mkdir -p exes/aichixiangcai/memories/chats)",
+      "Bash(mkdir -p exes/aichixiangcai/memories/photos)",
+      "Bash(mkdir -p exes/aichixiangcai/memories/social)",
+      "Bash(python -m py_compile \"长期会话记忆.py\")",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('长期会话记忆.py', encoding='utf-8'\\).read\\(\\)\\)\")",
+      "Bash(python -c \"import sys; print\\(repr\\(sys.stdin.read\\(\\)\\)\\)\")",
+      "Bash(pip list:*)",
+      "Bash(python \"长期会话记忆.py\")",
+      "Bash(set PYTHONIOENCODING=utf-8)"
+    ]
+  }
+}

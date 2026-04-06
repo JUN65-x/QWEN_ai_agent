@@ -1,0 +1,64 @@
+{
+  "numStartups": 9,
+  "installMethod": "global",
+  "tipsHistory": {
+    "new-user-warmup": 9,
+    "plan-mode-for-complex-tasks": 2,
+    "terminal-setup": 2,
+    "memory-command": 3,
+    "theme-command": 5,
+    "powershell-tool-env": 5,
+    "status-line": 5,
+    "prompt-queue": 5,
+    "enter-to-steer-in-relatime": 5,
+    "todo-list": 5,
+    "install-github-app": 5,
+    "install-slack-app": 6,
+    "drag-and-drop-images": 6,
+    "double-esc-code-restore": 6,
+    "continue": 8,
+    "shift-tab": 9,
+    "image-paste": 9,
+    "custom-agents": 9,
+    "agent-flag": 9,
+    "desktop-app": 9,
+    "web-app": 9,
+    "mobile-app": 9,
+    "feedback-command": 9
+  },
+  "firstStartTime": "2026-03-31T12:48:55.740Z",
+  "opusProMigrationComplete": true,
+  "sonnet1m45MigrationComplete": true,
+  "migrationVersion": 11,
+  "userID": "34dc1bafe61efaf0978fdee886fc226f2008e9950a229b72f1c08d1424f453b3",
+  "hasCompletedOnboarding": true,
+  "projects": {
+    "C:/Windows/system32": {
+      "allowedTools": [],
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": true,
+      "projectOnboardingSeenCount": 2,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false
+    }
+  },
+  "opus1mMergeNoticeSeenCount": 6,
+  "lastReleaseNotesSeen": "2.1.89",
+  "officialMarketplaceAutoInstallAttempted": true,
+  "officialMarketplaceAutoInstalled": true,
+  "skillUsage": {
+    "create-ex": {
+      "usageCount": 3,
+      "lastUsedAt": 1775031546233
+    },
+    "ex-first-love": {
+      "usageCount": 1,
+      "lastUsedAt": 1775032995694
+    }
+  },
+  "showSpinnerTree": false,
+  "changelogLastFetched": 1775031156726
+}
